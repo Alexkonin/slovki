@@ -1,5 +1,5 @@
-const prefix='slovki-shell-', cacheName=prefix+'4cba6b39e03ebe37'
-const assets=["./Manrope-OFL.txt","./Manrope-Variable.ttf","./NOTICES.txt","./Oswald-OFL.txt","./Oswald-Variable.ttf","./SOURCES.txt","./app.webmanifest","./assets/index-DwFCt_sS.js","./assets/index-JnjDVE5t.css","./assets/words-Bqo0XPtg.bin","./icon-180.png","./icon-192.png","./icon-512.png","./index.html","./logo.svg","./mountains.svg"]
+const prefix='slovki-shell-', cacheName=prefix+'d03bd0cf5dfb68d3'
+const assets=["./Manrope-OFL.txt","./Manrope-Variable.ttf","./NOTICES.txt","./Oswald-OFL.txt","./Oswald-Variable.ttf","./SOURCES.txt","./app.webmanifest","./assets/index-CK21bEhU.css","./assets/index-KDUapBWg.js","./assets/words-Bqo0XPtg.bin","./icon-180.png","./icon-192.png","./icon-512.png","./index.html","./logo.svg","./mountains.svg"]
 self.addEventListener('install',event=>event.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(assets.map(url=>new Request(url,{cache:'reload'}))))))
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  for(const key of await caches.keys()) if(key.startsWith(prefix)&&key!==cacheName) await caches.delete(key)
