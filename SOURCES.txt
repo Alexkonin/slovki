@@ -55,6 +55,8 @@ https://creativecommons.org/licenses/by/2.0/fr/ — изменены выбор�
 Оценка частоты — wordfreq (Robyn Speer, 2018, CC BY-SA 4.0), https://github.com/rspeer/wordfreq#sources-and-citation
 Английские черновики — Qwen3 (Qwen Team), проверка смысловой близости — paraphrase-multilingual-MiniLM-L12-v2.
 Slovki · авторские задания, примеры, правки и разметка. Поиск и ответы не передаются моделям в интернете.
+Русская озвучка · Piper ru_RU-natasha-medium, SOVA TTS (CC BY 4.0), ./voice/NATASHA.txt
+Преобразование текста в фонемы · eSpeak NG через ephone 1.0.2, описание и исходники в ./voice/CREDITS.txt и ./voice/ephone-1/
 Британское произношение · eSpeak NG / Piper, en_GB-cori-medium, https://huggingface.co/rhasspy/piper-voices (MIT)
 Модель построена на Hi-Fi Multi-Speaker English TTS Dataset, NVIDIA Corporation, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 Cori Samuel, LibriVox. Описание модели и лицензии движка в ./voice/CORI.txt, ./voice/LICENSE-ORT.txt и ./voice/ThirdPartyNotices.txt.

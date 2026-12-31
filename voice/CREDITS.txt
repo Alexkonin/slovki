@@ -1,0 +1,11 @@
+Piper voices distributed unchanged from https://huggingface.co/rhasspy/piper-voices
+en_GB-cori-medium: Cori Samuel, Hi-Fi TTS, see CORI.txt.
+ru_RU-natasha-medium: SOVA TTS, Natasha (http://dataset.sova.ai/SOVA-TTS/natasha), see NATASHA.txt.
+Dataset attribution: https://creativecommons.org/licenses/by/4.0/
+https://huggingface.co/rhasspy/piper-voices/tree/8d2c956a41f53fda9e69322732b123196795ab29/ru/ru_RU/natasha/medium
+
+The standalone phonemizer under ephone-1/ uses ephone 1.0.2 by sjmik (eSpeak NG).
+https://github.com/sjmik/ephone-js/tree/v1.0.2
+GPL, see ephone-1/COPYING. Unmodified ephone.js and language modules from npm.
+Corresponding source including build scripts: ephone-1/ephone-src-1.0.2.tar.gz
+The worker entry point ipa.js is provided in source form in the same directory.

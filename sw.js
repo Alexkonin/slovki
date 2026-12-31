@@ -1,5 +1,5 @@
-const prefix='slovki-shell-', cacheName=prefix+'7c338475a60b267b'
-const assets=["./Manrope-OFL.txt","./Manrope-Variable.ttf","./NOTICES.txt","./Oswald-OFL.txt","./Oswald-Variable.ttf","./SOURCES.txt","./app.webmanifest","./assets/index-DbC3AZtm.css","./assets/index-Ds-f9d0f.js","./assets/words-Bqo0XPtg.bin","./icon-180.png","./icon-192.png","./icon-512.png","./index.html","./logo.svg","./mountains.svg"]
+const prefix='slovki-shell-', cacheName=prefix+'dbb83c1e7d81e6a4'
+const assets=["./Manrope-OFL.txt","./Manrope-Variable.ttf","./NOTICES.txt","./Oswald-OFL.txt","./Oswald-Variable.ttf","./SOURCES.txt","./app.webmanifest","./assets/index-B7Slwu6q.css","./assets/index-myFxrNCT.js","./assets/words-Bqo0XPtg.bin","./icon-180.png","./icon-192.png","./icon-512.png","./index.html","./logo.svg","./mountains.svg"]
 self.addEventListener('install',event=>event.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(assets.map(url=>new Request(url,{cache:'reload'}))))))
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  for(const key of await caches.keys()) if(key.startsWith(prefix)&&key!==cacheName) await caches.delete(key)
@@ -7,10 +7,10 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{
 })()))
 self.addEventListener('fetch',event=>{
  const r=event.request
- if(r.method!=='GET'||!r.url.startsWith(self.registration.scope))return
+ if(r.headers.has('X-Slovki-Pack')||r.method!=='GET'||!r.url.startsWith(self.registration.scope))return
  if(r.url.startsWith(self.registration.scope+'voice/')){
    event.respondWith(caches.open('slovki-cori-v1').then(async cache=>{
-      const hit=await cache.match(r)
+      const hit=await cache.match(r,{ignoreVary:true})
       if(hit)return hit
       const res=await fetch(r)
       if(res.ok&&res.status===200)await cache.put(r,res.clone()).catch(()=>{})
