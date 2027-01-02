@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#7bcfce"/><stop offset="1" stop-color="#fff6bd"/></linearGradient></defs>
+<rect fill="url(#sky)" x="0" y="0" width="160" height="160" rx="0"/>
+<circle fill="#fff7da" cx="105" cy="47" r="30"/>
+<path fill="#fff7da" d="M0 50h53q-3-7-15-6-10-19-26-5-8-3-12 0zm107-17h53V19q-9-5-16 4-13-5-19 4-12-1-18 6"/>
+<path fill="none" stroke="#10364a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M36 21q6-1 9 4 2-6 10-7m1 14q4-1 6 3 2-5 7-5"/>
+<path fill="#84abb3" d="M0 90L38 44L68 76L94 51L149 92L160 81V120H0Z"/>
+<path fill="#fff7da" d="M18 68L38 44L55 62L41 58L36 66L31 61ZM75 69L94 51L114 66L94 61L89 67L86 63Z"/>
+<path fill="#47868b" d="M0 57L39 75L68 89L115 74L160 68V118H0"/>
+<path fill="#217974" d="M0 69Q48 88 122 95L160 83V122H0"/>
+<rect fill="#6dc2cc" x="0" y="96" width="160" height="64" rx="0"/>
+<path fill="#84d3b2" d="M0 97H160L93 116L68 115Z"/>
+<path fill="none" stroke="#fff7da" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M64 101H101M79 105H106M65 109H89M59 122H85M85 128H115"/>
+<g transform="translate(138 116) scale(1.25)"><path fill="#105455" d="M-3 0H3V-10H21L9-30H16L6-49H10L0-71L-10-49H-6L-16-30H-9L-21-10H-3Z"/></g>
+<g transform="translate(115 106) scale(0.69)"><path fill="#217974" d="M-3 0H3V-10H21L9-30H16L6-49H10L0-71L-10-49H-6L-16-30H-9L-21-10H-3Z"/></g>
+<g transform="translate(16 123) scale(1.4)"><path fill="#105455" d="M-3 0H3V-10H21L9-30H16L6-49H10L0-71L-10-49H-6L-16-30H-9L-21-10H-3Z"/></g>
+<g transform="translate(43 111) scale(0.83)"><path fill="#105455" d="M-3 0H3V-10H21L9-30H16L6-49H10L0-71L-10-49H-6L-16-30H-9L-21-10H-3Z"/></g>
+<path fill="#105455" d="M0 104L55 112L71 116L0 132M160 111Q129 109 98 118L160 133"/>
+<path fill="#10364a" d="M0 119L52 129L112 160H0M160 118L140 137L97 149L83 160H160"/>
+<g transform="translate(29 147) scale(1)"><path fill="#10364a" d="M-3 0H3V-10H21L9-30H16L6-49H10L0-71L-10-49H-6L-16-30H-9L-21-10H-3Z"/></g>
+<g transform="translate(153 144) scale(1.5)"><path fill="#10364a" d="M-3 0H3V-10H21L9-30H16L6-49H10L0-71L-10-49H-6L-16-30H-9L-21-10H-3Z"/></g>
+<path fill="#f7663b" d="M70 115H99Q95 124 85 122Q74 122 70 115"/>
+<path fill="none" stroke="#10364a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M82 112L91 125"/>
+</svg>
